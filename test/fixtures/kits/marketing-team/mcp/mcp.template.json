@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "twitter": {
+      "command": "npx",
+      "args": ["-y", "@fixtures/twitter-mcp"],
+      "env": {
+        "API_KEY": "",
+        "API_SECRET_KEY": ""
+      }
+    },
+    "producthunt": {
+      "command": "npx",
+      "args": ["-y", "@fixtures/producthunt-mcp"],
+      "env": {
+        "PRODUCTHUNT_ACCESS_TOKEN": ""
+      }
+    }
+  }
+}

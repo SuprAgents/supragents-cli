@@ -1,0 +1,22 @@
+{
+  "name": "supragents",
+  "version": "0.1.0",
+  "description": "Installer CLI for Supragents kits — installs agent/skill/command bundles into a Claude Code project.",
+  "type": "module",
+  "bin": {
+    "supragents": "./bin/supragents.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}
