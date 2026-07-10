@@ -18,5 +18,9 @@
     "test": "node --test test/*.test.js"
   },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/supragents/supragents-cli.git"
+  },
   "dependencies": {}
 }
